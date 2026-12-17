@@ -15,11 +15,11 @@ It's written in python using PyQt6
 
 ## Installation
 
-install Python 3.12 or newer
+install Python 3.12 or newer:
 
 https://www.python.org/downloads/
 
-install uv
+install uv:
 
 https://docs.astral.sh/uv/getting-started/installation/
 
@@ -41,12 +41,19 @@ uv run main.py http://your-self-hosted-bunnynode/
 ## Exe File
 you can download the newest BunnyNode.exe file on:
 
-[BunnyNode/releases](https://github.com/MiklKanikl/BunnyNode/releases)
+https://github.com/MiklKanikl/BunnyNode/releases
 
 ## Backend
 the backend is open-source on:
 
-[BunnyNode-backend](https://github.com/MiklKanikl/BunnyNode-backend)
+https://github.com/MiklKanikl/BunnyNode-backend
+
+## Testing
+To run the tests run:
+
+```bash
+uv run pytest
+```
 
 ## Usage
 
